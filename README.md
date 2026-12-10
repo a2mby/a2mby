@@ -1,4 +1,4 @@
-<img src="abdalrahman.png" width="132" align="right" alt="Abdalrahman Bani Younes speaking at an IEEE Computer Society JUST event" />
+
 
 # Abdalrahman Bani Younes
 
